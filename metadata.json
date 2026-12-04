@@ -1,0 +1,6 @@
+{
+  "name": "Mapa da Aprovação — Nova CPA",
+  "description": "Prepare-se para a Nova CPA com 60 fichas visuais de estudo, explicações, exemplos práticos e questões comentadas. Conheça o Mapa da Aprovação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
