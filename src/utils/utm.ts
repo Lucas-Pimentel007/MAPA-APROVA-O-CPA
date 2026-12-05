@@ -4,6 +4,10 @@ export function buildCheckoutUrl(baseCheckoutUrl: string): string {
     return "";
   }
 
+  if (typeof window === "undefined") {
+    return trimmed;
+  }
+
   try {
     const targetUrl = new URL(trimmed, window.location.origin);
     const currentParams = new URLSearchParams(window.location.search);
@@ -22,7 +26,7 @@ export function buildCheckoutUrl(baseCheckoutUrl: string): string {
 
 export function redirectToCheckout(baseCheckoutUrl: string): void {
   const finalUrl = buildCheckoutUrl(baseCheckoutUrl);
-  if (!finalUrl) return;
+  if (!finalUrl || typeof window === "undefined") return;
   window.location.assign(finalUrl);
 }
 

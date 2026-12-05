@@ -129,6 +129,8 @@ export default function App() {
           <div className="mt-[18px] w-[90%] max-w-[380px] md:max-w-[450px]">
             <SmartImage
               src={CONFIG.imagens.heroMockupCompleto}
+              srcSet={CONFIG.imagens.heroMockupSrcSet}
+              sizes="(max-width: 767px) 90vw, 450px"
               alt="Mockup completo do Mapa da Aprovação Nova CPA com 60 fichas visuais e 6 bônus"
               placeholderLabel="Mockup Principal (1:1)"
               aspectClassName="aspect-square"

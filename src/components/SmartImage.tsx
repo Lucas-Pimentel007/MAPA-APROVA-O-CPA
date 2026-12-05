@@ -2,6 +2,8 @@ import { useState } from "react";
 
 interface SmartImageProps {
   src: string;
+  srcSet?: string;
+  sizes?: string;
   alt: string;
   placeholderLabel: string;
   className?: string;
@@ -16,6 +18,8 @@ interface SmartImageProps {
 
 export function SmartImage({
   src,
+  srcSet,
+  sizes,
   alt,
   placeholderLabel,
   className = "",
@@ -50,6 +54,8 @@ export function SmartImage({
   return (
     <img
       src={trimmedSrc}
+      srcSet={srcSet}
+      sizes={sizes}
       alt={alt}
       loading={loading}
       fetchPriority={fetchPriority}

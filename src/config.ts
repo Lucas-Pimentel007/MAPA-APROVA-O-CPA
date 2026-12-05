@@ -1,43 +1,45 @@
 export const CONFIG = {
   imagens: {
-    heroMockupCompleto: "https://i.ibb.co/Q7wH3tg0/MOCKUP-PRINCIPAL-PAG-VENDAS.webp",
-    mockupSemBonus: "https://i.ibb.co/Rpyq4Gvz/MOCKUP-SECUNDARIO-PAG-VENDAS.webp",
-    homemComMaterial: "https://i.ibb.co/Z1W5zFjq/homem-segurando-o-produto.webp",
+    heroMockupCompleto: "/images/hero-mockup-900.webp",
+    heroMockupSrcSet:
+      "/images/hero-mockup-480.webp 480w, /images/hero-mockup-640.webp 640w, /images/hero-mockup-900.webp 900w",
+    mockupSemBonus: "/images/mockup-basico.webp",
+    homemComMaterial: "/images/homem-material.webp",
 
-    social01: "https://i.ibb.co/qY0QBXq0/FILE.webp",
+    social01: "/images/social-01.webp",
     social02: "",
     social03: "",
 
     fichasCarrossel: [
-      "https://i.ibb.co/0jSJ6f29/60.jpg", // Ficha 01
-      "https://i.ibb.co/mrp6pNcS/55.jpg", // Ficha 02
-      "https://i.ibb.co/TqxnyMMf/47.jpg", // Ficha 03
-      "https://i.ibb.co/whq5zkN3/50.jpg", // Ficha 04
-      "https://i.ibb.co/qLwrB8ZT/34.jpg", // Ficha 05
-      "https://i.ibb.co/TqR52K7j/21.jpg", // Ficha 06
-      "https://i.ibb.co/ccfXphXx/29.jpg", // Ficha 07
-      "https://i.ibb.co/TZkyn1J/2.jpg",   // Ficha 08
-      "https://i.ibb.co/nsKB5HQq/7.jpg",  // Ficha 09
-      "https://i.ibb.co/XrW8yKz3/11.jpg", // Ficha 10
+      "/images/ficha-01.webp", // Ficha 01
+      "/images/ficha-02.webp", // Ficha 02
+      "/images/ficha-03.webp", // Ficha 03
+      "/images/ficha-04.webp", // Ficha 04
+      "/images/ficha-05.webp", // Ficha 05
+      "/images/ficha-06.webp", // Ficha 06
+      "/images/ficha-07.webp", // Ficha 07
+      "/images/ficha-08.webp", // Ficha 08
+      "/images/ficha-09.webp", // Ficha 09
+      "/images/ficha-10.webp", // Ficha 10
     ],
 
-    bonus01: "https://i.ibb.co/j9GVtJz1/capa-1-150-questoes.webp",
+    bonus01: "/images/bonus-01.webp",
     bonus02: "https://i.ibb.co/mrGR6Y7H/capa-2-formulas-e-calculos.webp",
-    bonus03: "https://i.ibb.co/9mfXCF63/capa-3-antipegadinhas.webp",
-    bonus04: "https://i.ibb.co/ymcpJ3nL/capa-4-planos-de-estudos.webp",
-    bonus05: "https://i.ibb.co/k6qq7yNW/capa-4-mercado-financeiro.webp",
-    bonus06: "https://i.ibb.co/8g1Jg1Rt/capa-6-revisao-expressa.webp",
+    bonus03: "/images/bonus-03.webp",
+    bonus04: "/images/bonus-04.webp",
+    bonus05: "/images/bonus-05.webp",
+    bonus06: "/images/bonus-06.webp",
 
-    planoBasico: "https://i.ibb.co/Rpyq4Gvz/MOCKUP-SECUNDARIO-PAG-VENDAS.webp",
-    planoCompleto: "https://i.ibb.co/Q7wH3tg0/MOCKUP-PRINCIPAL-PAG-VENDAS.webp",
-    planoCompletoTopo: "https://i.ibb.co/twGfyK5j/FILE-3.webp",
-    mockupPopup: "https://i.ibb.co/Q7wH3tg0/MOCKUP-PRINCIPAL-PAG-VENDAS.webp",
+    planoBasico: "/images/mockup-basico.webp",
+    planoCompleto: "/images/hero-mockup-640.webp",
+    planoCompletoTopo: "/images/plano-completo-topo.webp",
+    mockupPopup: "/images/hero-mockup-480.webp",
 
-    seloGarantia15Dias: "https://i.ibb.co/3mHqcydK/selo-garantia.webp",
+    seloGarantia15Dias: "/images/selo-garantia.webp",
 
-    iconeCompra: "https://i.ibb.co/Ld0rs60B/FILE.webp",
-    iconeEmail: "https://i.ibb.co/z3Ff7hD/FILE-1.webp",
-    iconeMaterial: "https://i.ibb.co/Q7wj3Wbn/FILE-2.webp",
+    iconeCompra: "/images/icone-compra.webp",
+    iconeEmail: "/images/icone-email.webp",
+    iconeMaterial: "/images/icone-material.webp",
   },
 
   checkout: {

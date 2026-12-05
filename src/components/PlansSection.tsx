@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { CONFIG } from "../config";
 import { CheckIcon } from "./Icons";
 import { BASIC_PLAN_BENEFITS, COMPLETE_PLAN_BENEFITS } from "../data/landingData";
@@ -10,7 +11,13 @@ interface PlansSectionProps {
 }
 
 export function PlansSection({ onOpenUpgradeModal }: PlansSectionProps) {
-  const completeCheckoutUrl = buildCheckoutUrl(CONFIG.checkout.planoCompleto2790);
+  const [completeCheckoutUrl, setCompleteCheckoutUrl] = useState<string>(
+    CONFIG.checkout.planoCompleto2790
+  );
+
+  useEffect(() => {
+    setCompleteCheckoutUrl(buildCheckoutUrl(CONFIG.checkout.planoCompleto2790));
+  }, []);
 
   return (
     <section
